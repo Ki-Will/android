@@ -22,6 +22,8 @@ import argparse
 from collections import defaultdict
 from typing import List, Tuple, Dict
 
+import utils.transport
+import utils.session
 def parse_release_url(release_url: str) -> Tuple[str, str, str]:
     """Extract owner, repo name, and tag from a GitHub release URL.
 
